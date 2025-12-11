@@ -1,0 +1,39 @@
+body {
+    background-color: #111;
+    color: #eee;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2, h3 {
+    color: #c7a86a;
+}
+
+.card {
+    background-color: #222;
+    color: #eee;
+    border: 1px solid #444;
+}
+
+footer {
+    margin-top: 40px;
+}
+
+/* Desktop: carrossel com 70% de largura */
+.carousel-width {
+    width: 70%;
+    margin: 0 auto; /* centraliza */
+}
+
+/* Imagens ocupam toda a largura do carrossel */
+.carousel-width .carousel-item img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Tablet e mobile: ocupa 100% */
+@media (max-width: 992px) {
+    .carousel-width {
+        width: 100%;
+    }
+}
